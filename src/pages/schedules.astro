@@ -23,8 +23,8 @@ const formatLaunchDate = (dateString: string) => {
     <div class="schedule-controls">
       <label for="schedule-order">Sort launches</label>
       <select id="schedule-order" aria-label="Sort launches by date">
-        <option value="newest" selected>Oldest to latest</option>
-        <option value="oldest">Latest to oldest</option>
+        <option value="oldest" selected>Oldest to latest</option>
+        <option value="newest">Latest to oldest</option>
       </select>
     </div>
 
@@ -52,7 +52,8 @@ import '../lib/countdown.ts';
 const orderselect = document.querySelector<HTMLSelectElement>('#schedule-order');
 const launchlist = document.querySelector<HTMLElement>('.cards-section');
 
-orderselect?.addEventListener('change', () => {
+const sortLaunches = () => {
+  if (!orderselect) return;
   if (!launchlist) return;
 
   const newestFirst = orderselect.value === 'newest';
@@ -68,7 +69,10 @@ orderselect?.addEventListener('change', () => {
     return newestFirst ? validB - validA : validA - validB;
   });
   cards.forEach((card) => launchlist.append(card));
-});
+};
+
+orderselect?.addEventListener('change', sortLaunches);
+sortLaunches();
 </script>
 <style>
 
