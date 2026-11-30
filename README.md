@@ -31,7 +31,14 @@ Make sure you have the following installed:
 - Node.js, meeting the requirements of your installed Astro version.
 - npm.
 - Git, if you want to clone the repository.
+- Add following API's:
 
+  #### SPACEFLIGHT API URL
+  https://api.spaceflightnewsapi.net/v4
+  #### LAUNCHES API URL
+  https://lldev.thespacedevs.com/2.3.0
+  #### MANUFACTURER API URL
+  https://lldev.thespacedevs.com/2.2.0
 ### Install Dependencies
 
 ```bash
