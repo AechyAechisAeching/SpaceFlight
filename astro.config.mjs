@@ -9,14 +9,9 @@ export default defineConfig({
   trailingSlash: 'never',
 
   prefetch: {
-
     prefetchAll: true,
     defaultStrategy: 'viewport',
   },
-
-
-
-
 
   image: {
     remotePatterns: [
